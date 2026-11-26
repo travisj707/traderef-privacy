@@ -1,29 +1,43 @@
 # TradeRef Privacy Policy
 
-*Last updated: June 2025*
+*Last updated: November 26, 2026*
 
-TradeRef is an offline industrial reference application. This privacy policy explains simply and plainly how your information is handled.
+## App information and local storage
 
-## What we collect
+TradeRef is a bilingual educational and general reference application for industrial maintenance and skilled trades.
 
-Nothing. TradeRef does not collect, store, or transmit any personal information. The app runs entirely on your device and does not require an account, login, or internet connection.
+Core reference tools and measurement conversions are designed to operate offline without requiring an account. The application stores consent and preferences locally on your device.
 
-## Feedback
+## Feedback and support
 
-The app includes an optional feedback feature. If you choose to use it, your message is sent directly from your device's email client to officialtraderef@gmail.com. We do not see or store your email address unless you include it in your message. Feedback is entirely voluntary.
+In-app feedback submission is currently disabled in the corrected version of TradeRef.
 
-## Third parties
+If you voluntarily contact TradeRef by email, we receive your email address, message and any information you choose to provide. This information is used to respond to inquiries, resolve problems and improve support.
 
-TradeRef does not use analytics services, advertising networks, or any third-party SDKs that collect data.
+## Third-party services
 
-## Children
+Google Play, device services and email providers may process information under their respective privacy policies.
 
-TradeRef does not knowingly collect information from anyone, including children.
+Our privacy policy website is hosted through GitHub Pages, which logs visitor IP addresses for security purposes.
 
-## Changes
+We do not sell personal information or use support correspondence for targeted advertising.
 
-If this policy changes in a future version — for example if account features are added — this document will be updated and the new policy will be available before any such update is released.
+## Data retention and deletion
+
+Locally stored app preferences and consent information can be removed by clearing the application's storage through your device settings.
+
+Support correspondence is retained only as necessary to address inquiries and satisfy applicable legal obligations. You may request deletion of your personal information by contacting us.
+
+## Children's privacy
+
+TradeRef is intended for adult learners and skilled tradespeople. We do not knowingly collect personal information from children under 13.
+
+## Policy changes
+
+This policy will be updated when data practices change. New data collection or paid features will be disclosed as applicable before their introduction.
 
 ## Contact
+
+For privacy questions, support or deletion requests, contact:
 
 officialtraderef@gmail.com
